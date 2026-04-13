@@ -1,0 +1,14 @@
+{
+  "Riverpod NotifierProvider (safe & correct)": {
+    "prefix": "nprovider",
+    "description": "NotifierProvider using first word of filename",
+    "body": [
+      "import 'package:hooks_riverpod/hooks_riverpod.dart';",
+      "",
+      "final ${TM_FILENAME_BASE/(.*)/${1:/camelcase}/} =",
+      "    NotifierProvider.autoDispose<${TM_FILENAME_BASE/([^_]+).*/${1:/pascalcase}/}Controller, ${TM_FILENAME_BASE/([^_]+).*/${1:/pascalcase}/}State>(",
+      "  ${TM_FILENAME_BASE/([^_]+).*/${1:/pascalcase}/}Controller.new,",
+      ");"
+    ]
+  }
+}

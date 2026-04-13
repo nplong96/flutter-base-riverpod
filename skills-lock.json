@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "flutter-riverpod-expert": {
+      "source": "juparave/dotfiles",
+      "sourceType": "github",
+      "computedHash": "1c6906245c711286fbf76d3723979a5621bb8905087c8708f23c0ca6b99a1f2b"
+    }
+  }
+}

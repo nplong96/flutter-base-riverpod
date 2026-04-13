@@ -1,0 +1,38 @@
+{
+  "Riverpod Controller (Notifier from filename)": {
+    "prefix": "ncontroller",
+    "description": "Create Riverpod Notifier Controller using filename",
+    "body": [
+      "import 'package:riverpod/riverpod.dart';",
+      "",
+      "class ${1:${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/}} extends Notifier<${4:State}> {",
+      "",
+      "  @override",
+      "  ${4} build() {",
+      "    return const ${4}(",
+      "      isLoading: false,",
+      "    );",
+      "  }",
+      "",
+      "  // ====================== ",
+      "  // ACTIONS",
+      "  // ====================== ",
+      "",
+      "  Future<void> ${5:action}() async {",
+      "    if (state.isLoading) return;",
+      "",
+      "    try {",
+      "      state = state.copyWith(isLoading: true);",
+      "",
+      "      // TODO: call API",
+      "      await Future.delayed(const Duration(seconds: 1));",
+      "",
+      "      state = state.copyWith(isLoading: false);",
+      "    } catch (e) {",
+      "      state = state.copyWith(isLoading: false);",
+      "    }",
+      "  }",
+      "}"
+    ]
+  }
+}

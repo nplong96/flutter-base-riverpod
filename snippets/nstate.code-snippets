@@ -1,0 +1,37 @@
+{
+	"Riverpod State (immutable from filename)": {
+		"prefix": "nstate",
+		"description": "Create immutable State class with copyWith using filename",
+		"body": [
+			"import 'package:flutter/foundation.dart';",
+			"",
+			"@immutable",
+			"class ${1:${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/}} {",
+			"",
+			"  const ${1}({",
+			"    required this.isLoading,",
+			"  });",
+			"",
+			"  final bool isLoading;",
+			"",
+			"  // ====================== ",
+			"  // GETTERS",
+			"  // ====================== ",
+			"",
+			"  bool get isIdle => !isLoading;",
+			"",
+			"  // ====================== ",
+			"  // COPY",
+			"  // ====================== ",
+			"",
+			"  ${1} copyWith({",
+			"    bool? isLoading,",
+			"  }) {",
+			"    return ${1}(",
+			"      isLoading: isLoading ?? this.isLoading,",
+			"    );",
+			"  }",
+			"}"
+		]
+	}
+}
